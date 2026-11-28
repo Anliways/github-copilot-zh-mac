@@ -20,11 +20,11 @@ GitHub Copilot 桌面版没有官方中文。这个插件把汉化直接打在�
 
 *A background watcher detects official updates and re-applies the localization within minutes, with a notification.*
 
-### 覆盖量大
+### 只译界面
 
-合并词典 9,780 条精确翻译 + 183 条正则规则，实测替换 7,495 处界面文案。
+界面词典 4,509 条精确翻译 + 183 条正则规则，实测替换 5,827 处。词条只收录实际出现在界面资源中的文案；表情数据、第三方库、诊断页等非界面资源整体不碰，稳定性优先。
 
-*A merged dictionary of 9,780 exact entries + 183 regex rules; 7,495 replacements applied in testing.*
+*A UI-only dictionary of 4,509 exact entries + 183 regex rules; 5,827 replacements applied in testing. Data and library bundles are left untouched for stability.*
 
 ### 随时可还原
 
@@ -103,7 +103,7 @@ zsh plugin/install_plugin.sh
 
 **为什么账号页、个别设置区块还是英文？**
 
-这些文案不在本地程序文件里，是应用运行时动态下发的，本地补丁无法触及。本地资源内的文案已全部覆盖（151 个文本资源，跳过 0 个；仅 3 个零余量的微型 bundle 共 16 条因物理长度限制保留英文）。
+这些文案不在本地程序文件里，是应用运行时动态下发的，本地补丁无法触及。本地资源内的界面文案已覆盖（99 个界面资源参与替换）；数据与库类资源（表情数据、第三方库、诊断页等 51 个 bundle）按保守策略整体不译，另有 3 个零余量的微型 bundle 共 16 条因物理长度限制保留英文。
 
 **官方更新后汉化没了怎么办？**
 
@@ -122,7 +122,7 @@ zsh ~/copilot-zh-mac/plugin/uninstall_plugin.sh
 | 路径 | 内容 |
 | --- | --- |
 | `patch_full.py` | 补丁器（资源表定位、替换、重压缩回写、丢条塞回） |
-| `dict_merged.json` | 合并词典：精确 9,780 条 + 正则 183 条 |
+| `dict_merged.json` | 界面词典：精确 4,509 条 + 正则 183 条 |
 | `analyze_hits.py` | 排查工具：列出每个 bundle 命中的词条 |
 | `mine_untranslated.py` | 盘点工具：提取未被词典覆盖的英文文案候选 |
 | `plugin/plugin_apply.sh` | 应用引擎：哈希比对 → 备份 → 补丁 → 写回 → 重签名 |

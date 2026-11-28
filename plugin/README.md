@@ -14,7 +14,7 @@
 | `state/applied.sha` | 当前已汉化主程序的哈希 |
 | `state/applied_dict.sha` | 汉化时所用词典的哈希；词典更新后 watcher 会据此自动重打 |
 | `plugin.log` | 运行日志（「汉化应用完成」= 成功） |
-| `../patch_full.py` + `../dict_merged.json` | 补丁器（资源表自动定位，适配新版本）与词典（精确 9,780 + 正则 183） |
+| `../patch_full.py` + `../dict_merged.json` | 补丁器（资源表自动定位，适配新版本）与词典（精确 4,509 + 正则 183，只含界面文案） |
 
 ## 日常
 
@@ -36,7 +36,10 @@ zsh ~/copilot-zh-mac/plugin/uninstall_plugin.sh
   不是界面文案。译成「主页」后应用会在启动、尤其是登录刷新阶段触发视图崩溃
   （"Something went wrong" 错误页，Reload 无效）——2026-11-28 二分实测定位，
   `plugin_apply.sh` 已通过 `PATCH_DENY="Home"` 永久排除（损失仅 26 处替换中的
-  "Home" 字面量，全量仍有 7,495 处）。以后加排除词条只往这个名单里加。
+  "Home" 字面量，保守版词典下全量 5,827 处）。以后加排除词条只往这个名单里加。
+- 保守策略（2026-11-28 起）：词典只收录出现在界面资源中的文案（4,509 条），
+  且 `plugin_apply.sh` 里的 `PATCH_SKIP` 永久排除 51 个数据/库类 bundle
+  （gemoji 表情数据、vendor-*、诊断页、语法高亮与主题数据等），这些资源整体不译。
 - 若再遇视图崩溃：先还原 pristine 看原版是否正常（隔离是补丁还是应用问题），
   再用 `patch_full.py` 的 `PATCH_SKIP`（按 bundle 名子串）/ `PATCH_DENY`（按词条）
   二分定位；分析工具 `analyze_hits.py` 可列出每个 bundle 命中的词条。
