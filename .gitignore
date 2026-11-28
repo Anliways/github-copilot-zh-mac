@@ -1,0 +1,7 @@
+# 插件运行状态与日志（每台机器本地生成，不要提交）
+# Runtime state and logs (generated locally on each machine)
+plugin/state/
+plugin/*.log
+plugin/CopilotZhHelper.app/
+full_report.json
+*.zh-new
