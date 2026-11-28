@@ -173,48 +173,77 @@ def main():
             text = brotli.decompress(blob).decode("utf-8")
         except Exception:
             continue
-        n = 0
+        orig_len = e["data_len"]
+        orig_text = text
 
-        # a. 引号定界单遍替换：三种引号各扫一遍，凡被引号包住且内容命中词典的
-        #    字符串就地替换（覆盖普通字面量、JSX 属性、JSON.parse('...') 内嵌 JSON）
-        for delim, rx in DELIM_RES:
-            def cb(m, delim=delim):
-                c = m.group(1)
-                zh = exact.get(c)
-                if zh is not None and zh != c:
-                    cb.n += 1
-                    return delim + zh + delim
-                return m.group(0)
-            cb.n = 0
-            text = rx.sub(cb, text)
-            n += cb.n
+        def build(drop):
+            # a. 引号定界替换 + b. 长条目兜底 + c. 正则；drop 中的词条保持英文
+            t = orig_text
+            cnt = 0
+            applied = {}
+            for delim, rx in DELIM_RES:
+                def cb(m, delim=delim):
+                    c = m.group(1)
+                    zh = exact.get(c)
+                    if zh is not None and zh != c and c not in drop:
+                        cb.n += 1
+                        applied[c] = zh
+                        return delim + zh + delim
+                    return m.group(0)
+                cb.n = 0
+                t = rx.sub(cb, t)
+                cnt += cb.n
+            for en, zh in long_pairs:
+                if en in drop:
+                    continue
+                c = t.count(en)
+                if c:
+                    t = t.replace(en, zh)
+                    applied[en] = zh
+                    cnt += c
+            for rx, rep in patterns:
+                t, c = rx.subn(rep, t)
+                cnt += c
+            return t, cnt, applied
 
-        # b. 长条目全文兜底
-        for en, zh in long_pairs:
-            c = text.count(en)
-            if c:
-                text = text.replace(en, zh)
-                n += c
+        def try_fit(t):
+            nb = t.encode("utf-8")
+            for q in range(11, 0, -1):
+                c = brotli.compress(nb, quality=q)
+                if len(c) <= orig_len:
+                    return c
+            for w in (24, 22, 20, 18, 16, 14, 12, 10):
+                for q in (11, 9):
+                    try:
+                        c = brotli.compress(nb, quality=q, lgwin=w)
+                    except Exception:
+                        continue
+                    if len(c) <= orig_len:
+                        return c
+            return None
 
-        # c. 正则规则
-        for rx, rep in patterns:
-            text, c = rx.subn(rep, text)
-            n += c
-
+        text, n, applied = build(set())
         if not n:
             continue
-        orig_len = e["data_len"]
-        nb = text.encode("utf-8")
-        comp, used_q = None, None
-        for q in range(11, 0, -1):
-            c = brotli.compress(nb, quality=q)
-            if len(c) <= orig_len:
-                comp, used_q = c, q
-                break
+        comp = try_fit(text)
+        if comp is None and applied:
+            # 逐个丢弃体积增长最大的词条，直到塞得下（最多丢 15 条，其余保留中文）
+            growth = sorted(
+                applied.items(),
+                key=lambda kv: -(len(kv[1].encode("utf-8")) - len(kv[0].encode("utf-8"))))
+            drop = set()
+            for en, _zh in growth[:15]:
+                drop.add(en)
+                text, n, _a = build(drop)
+                comp = try_fit(text)
+                if comp is not None:
+                    print(f"  丢条塞回: {e['name']} 丢弃 {len(drop)} 条后成功（保留 {n} 处）")
+                    break
         if comp is None:
             skipped.append(e["name"])
             print(f"  跳过(压不回): {e['name']}  本应替换 {n} 处")
             continue
+        used_q = None
         off = e["data_off"]
         data[off:off + orig_len] = comp + b"\x00" * (orig_len - len(comp))
         struct.pack_into("<Q", data, e["entry_off"] + 0x18, len(comp))

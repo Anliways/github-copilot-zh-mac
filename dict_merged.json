@@ -35263,6 +35263,2938 @@
   [
    "Failed to update menu projects:",
    "更新菜单项目失败："
+  ],
+  [
+   "Permanently deletes ",
+   "永久删除 "
+  ],
+  [
+   "Restore ",
+   "恢复 "
+  ],
+  [
+   "Archives ",
+   "归档 "
+  ],
+  [
+   "This also deletes ",
+   "这也会删除 "
+  ],
+  [
+   "Archived ",
+   "已归档 "
+  ],
+  [
+   "Follows ",
+   "遵循 "
+  ],
+  [
+   "Also clears ",
+   "同时清除 "
+  ],
+  [
+   "Could not load part of the Markdown document: ",
+   "无法加载 Markdown 文档的一部分："
+  ],
+  [
+   "Could not prepare live editing: ",
+   "无法准备实时编辑："
+  ],
+  [
+   "Could not load branches: ",
+   "无法加载分支："
+  ],
+  [
+   "Destination: ",
+   "目标："
+  ],
+  [
+   "Removed: ",
+   "已移除："
+  ],
+  [
+   "Added: ",
+   "已添加："
+  ],
+  [
+   "Showing ",
+   "显示 "
+  ],
+  [
+   "Couldn't read setup steps. ",
+   "无法读取设置步骤。"
+  ],
+  [
+   "Couldn't load files. ",
+   "无法加载文件。"
+  ],
+  [
+   "Current frame rate: ",
+   "当前帧率："
+  ],
+  [
+   "Current database version is ",
+   "当前数据库版本是 "
+  ],
+  [
+   "Database file: ",
+   "数据库文件："
+  ],
+  [
+   "Branch: ",
+   "分支："
+  ],
+  [
+   "Choose or reconnect a GitHub account for ",
+   "请选择或重新连接 GitHub 账户："
+  ],
+  [
+   "Pull request: ",
+   "拉取请求："
+  ],
+  [
+   "Agent state: ",
+   "智能体状态："
+  ],
+  [
+   "Running. ",
+   "运行中。"
+  ],
+  [
+   "Recording… ",
+   "正在录音… "
+  ],
+  [
+   "Read-only details for ",
+   "只读详情："
+  ],
+  [
+   "Couldn't load Mission Control environments. ",
+   "无法加载 Mission Control 环境。"
+  ],
+  [
+   "Couldn't remove environment: ",
+   "无法移除环境："
+  ],
+  [
+   "Couldn't save environment: ",
+   "无法保存环境："
+  ],
+  [
+   "Couldn't save SSH host label: ",
+   "无法保存 SSH 主机标签："
+  ],
+  [
+   "Connected to ",
+   "已连接到 "
+  ],
+  [
+   "Version ",
+   "版本 "
+  ],
+  [
+   "This tour covers ",
+   "此导览涵盖 "
+  ],
+  [
+   "Resolve ",
+   "解决 "
+  ],
+  [
+   "JSON-RPC error: ",
+   "JSON-RPC 错误："
+  ],
+  [
+   "Suggested fix: ",
+   "建议的修复："
+  ],
+  [
+   "Couldn't load cloud automation runs: ",
+   "无法加载云自动化运行："
+  ],
+  [
+   "Loading ",
+   "正在加载 "
+  ],
+  [
+   "Repository GitHub account: ",
+   "仓库 GitHub 账户："
+  ],
+  [
+   "Couldn't complete the check: ",
+   "无法完成检查："
+  ],
+  [
+   "Pull request change needs confirmation",
+   "拉取请求变更需要确认"
+  ],
+  [
+   "Run ",
+   "运行 "
+  ],
+  [
+   "Pull request creation in progress",
+   "正在创建拉取请求"
+  ],
+  [
+   "Edit shape text",
+   "编辑形状文本"
+  ],
+  [
+   "Shape text editor",
+   "形状文本编辑器"
+  ],
+  [
+   "Align left",
+   "左对齐"
+  ],
+  [
+   "Align center",
+   "居中对齐"
+  ],
+  [
+   "Align right",
+   "右对齐"
+  ],
+  [
+   "Font family",
+   "字体"
+  ],
+  [
+   "Decrease font size",
+   "减小字号"
+  ],
+  [
+   "Increase font size",
+   "增大字号"
+  ],
+  [
+   "Text highlight color",
+   "文本突出显示颜色"
+  ],
+  [
+   "Numbered list",
+   "编号列表"
+  ],
+  [
+   "Line spacing",
+   "行距"
+  ],
+  [
+   "Paragraph spacing",
+   "段落间距"
+  ],
+  [
+   "Space before paragraph",
+   "段前间距"
+  ],
+  [
+   "Space after paragraph",
+   "段后间距"
+  ],
+  [
+   "Shape fill color",
+   "形状填充颜色"
+  ],
+  [
+   "Update plugins automatically",
+   "自动更新插件"
+  ],
+  [
+   "Reset to default zoom",
+   "重置为默认缩放"
+  ],
+  [
+   "Repository host",
+   "仓库主机"
+  ],
+  [
+   "Run on",
+   "运行于"
+  ],
+  [
+   "Update with Microsoft Store",
+   "通过 Microsoft Store 更新"
+  ],
+  [
+   "Primary project",
+   "主项目"
+  ],
+  [
+   "Awaiting Copilot",
+   "正在等待 Copilot"
+  ],
+  [
+   "Run via API",
+   "通过 API 运行"
+  ],
+  [
+   "Created by",
+   "创建者"
+  ],
+  [
+   "Star repository",
+   "收藏仓库"
+  ],
+  [
+   "Copy repository link",
+   "复制仓库链接"
+  ],
+  [
+   "Could not start a new session",
+   "无法启动新会话"
+  ],
+  [
+   "Back to main window",
+   "返回主窗口"
+  ],
+  [
+   "Could not load branches",
+   "无法加载分支"
+  ],
+  [
+   "Gists list",
+   "Gist 列表"
+  ],
+  [
+   "Keep mine",
+   "保留我的"
+  ],
+  [
+   "Not saved",
+   "未保存"
+  ],
+  [
+   "Historical text unavailable",
+   "历史文本不可用"
+  ],
+  [
+   "Memory ID copied",
+   "记忆 ID 已复制"
+  ],
+  [
+   "Search icons",
+   "搜索图标"
+  ],
+  [
+   "Session idle",
+   "会话空闲"
+  ],
+  [
+   "Failing check",
+   "检查失败"
+  ],
+  [
+   "Missing secret",
+   "缺少密钥"
+  ],
+  [
+   "Not available in this session",
+   "本次会话中不可用"
+  ],
+  [
+   "Sandbox owner",
+   "沙盒所有者"
+  ],
+  [
+   "Show changes",
+   "显示更改"
+  ],
+  [
+   "Voice inspector",
+   "语音检查器"
+  ],
+  [
+   "Developer tools",
+   "开发者工具"
+  ],
+  [
+   "Companion devices",
+   "配套设备"
+  ],
+  [
+   "Project name",
+   "项目名称"
+  ],
+  [
+   "State unavailable",
+   "状态不可用"
+  ],
+  [
+   "Review: Changes requested",
+   "审查：已请求更改"
+  ],
+  [
+   "Repository unavailable",
+   "仓库不可用"
+  ],
+  [
+   "Session already opening",
+   "会话已在打开中"
+  ],
+  [
+   "Shared project",
+   "共享项目"
+  ],
+  [
+   "Parallel slots",
+   "并行槽位"
+  ],
+  [
+   "Refresh model status",
+   "刷新模型状态"
+  ],
+  [
+   "Restart models on app restart",
+   "应用重启时重启模型"
+  ],
+  [
+   "Show in file manager",
+   "在文件管理器中显示"
+  ],
+  [
+   "Proposed improvement",
+   "建议的改进"
+  ],
+  [
+   "Proposed improvements",
+   "建议的改进"
+  ],
+  [
+   "Review improvement",
+   "查看改进建议"
+  ],
+  [
+   "Repository trust",
+   "仓库信任"
+  ],
+  [
+   "Run in terminal",
+   "在终端中运行"
+  ],
+  [
+   "Repositories folder",
+   "仓库文件夹"
+  ],
+  [
+   "SSH destination",
+   "SSH 目标"
+  ],
+  [
+   "Could not update pull request description",
+   "无法更新拉取请求描述"
+  ],
+  [
+   "Could not update task",
+   "无法更新任务"
+  ],
+  [
+   "Could not update issue title",
+   "无法更新议题标题"
+  ],
+  [
+   "Action required",
+   "需要操作"
+  ],
+  [
+   "Check skipped",
+   "检查已跳过"
+  ],
+  [
+   "Files view",
+   "文件视图"
+  ],
+  [
+   "No tour yet",
+   "尚无导览"
+  ],
+  [
+   "Regenerate tour",
+   "重新生成导览"
+  ],
+  [
+   "Download media",
+   "下载媒体"
+  ],
+  [
+   "Zoom out",
+   "缩小"
+  ],
+  [
+   "Zoom in",
+   "放大"
+  ],
+  [
+   "Search in title/body/comments",
+   "在标题/正文/评论中搜索"
+  ],
+  [
+   "Team review requested",
+   "已请求团队审查"
+  ],
+  [
+   "Filter by team review request",
+   "按团队审查请求筛选"
+  ],
+  [
+   "Filter by linked PR/issue",
+   "按关联的 PR/议题筛选"
+  ],
+  [
+   "Member list incomplete",
+   "成员列表不完整"
+  ],
+  [
+   "Membership unknown",
+   "成员资格未知"
+  ],
+  [
+   "No visible automations",
+   "没有可见的自动化"
+  ],
+  [
+   "WebView health summary",
+   "WebView 健康摘要"
+  ],
+  [
+   "DOM elements",
+   "DOM 元素"
+  ],
+  [
+   "Timer samples",
+   "计时器样本"
+  ],
+  [
+   "Memory and DOM",
+   "内存与 DOM"
+  ],
+  [
+   "UA memory API",
+   "UA 内存 API"
+  ],
+  [
+   "Workspace summaries",
+   "工作区摘要"
+  ],
+  [
+   "Workspaces and sessions",
+   "工作区与会话"
+  ],
+  [
+   "Visible rows",
+   "可见行"
+  ],
+  [
+   "Widget slots / canvases",
+   "小部件槽位 / 画布"
+  ],
+  [
+   "UI state",
+   "界面状态"
+  ],
+  [
+   "Workspace view",
+   "工作区视图"
+  ],
+  [
+   "Workspace view DOM",
+   "工作区视图 DOM"
+  ],
+  [
+   "WebSocket and store activity",
+   "WebSocket 与存储活动"
+  ],
+  [
+   "WebSocket received",
+   "WebSocket 已接收"
+  ],
+  [
+   "WebSocket sent",
+   "WebSocket 已发送"
+  ],
+  [
+   "Top received messages",
+   "接收最多的消息"
+  ],
+  [
+   "Top sent messages",
+   "发送最多的消息"
+  ],
+  [
+   "Text chars",
+   "文本字符数"
+  ],
+  [
+   "Tool detail",
+   "工具详情"
+  ],
+  [
+   "History not installed",
+   "历史记录未安装"
+  ],
+  [
+   "Other raw events",
+   "其他原始事件"
+  ],
+  [
+   "Transcript V2",
+   "转录 V2"
+  ],
+  [
+   "WebView diagnostics",
+   "WebView 诊断"
+  ],
+  [
+   "Copy snapshot JSON",
+   "复制快照 JSON"
+  ],
+  [
+   "Saving WebView diagnostics",
+   "正在保存 WebView 诊断"
+  ],
+  [
+   "Refresh WebView diagnostics",
+   "刷新 WebView 诊断"
+  ],
+  [
+   "Diff too large; showing new content only",
+   "差异过大；仅显示新内容"
+  ],
+  [
+   "Separate diff sections",
+   "分隔差异区块"
+  ],
+  [
+   "Made with AI",
+   "AI 生成"
+  ],
+  [
+   "Getting started checklist",
+   "入门清单"
+  ],
+  [
+   "Desktop notifications",
+   "桌面通知"
+  ],
+  [
+   "Authored items",
+   "我创建的"
+  ],
+  [
+   "State changes",
+   "状态变更"
+  ],
+  [
+   "Watched repositories",
+   "关注的仓库"
+  ],
+  [
+   "Team mentions",
+   "团队提及"
+  ],
+  [
+   "Default model for new sessions",
+   "新会话的默认模型"
+  ],
+  [
+   "Include Agent merge",
+   "包含智能体合并"
+  ],
+  [
+   "Graphics compatibility mode",
+   "图形兼容模式"
+  ],
+  [
+   "Usage data",
+   "使用数据"
+  ],
+  [
+   "Other settings",
+   "其他设置"
+  ],
+  [
+   "Dictation language",
+   "听写语言"
+  ],
+  [
+   "System prompt",
+   "系统提示词"
+  ],
+  [
+   "Voice control intro card",
+   "语音控制介绍卡"
+  ],
+  [
+   "Browser screenshot diagnostics",
+   "浏览器截图诊断"
+  ],
+  [
+   "Agent assessment override",
+   "智能体评估覆盖"
+  ],
+  [
+   "Copilot account",
+   "Copilot 账户"
+  ],
+  [
+   "Agent network",
+   "智能体网络"
+  ],
+  [
+   "Completed with blocked actions",
+   "已完成（有被阻止的操作）"
+  ],
+  [
+   "WSL environment disconnected",
+   "WSL 环境已断开"
+  ],
+  [
+   "Press ",
+   "按 "
+  ],
+  [
+   "Use ",
+   "使用 "
+  ],
+  [
+   "Type ",
+   "输入 "
+  ],
+  [
+   "Troubleshoot repository access",
+   "排查仓库访问问题"
+  ],
+  [
+   "Sign in to organization SSO",
+   "登录组织 SSO"
+  ],
+  [
+   "Update app authorization",
+   "更新应用授权"
+  ],
+  [
+   "Checking repository access",
+   "正在检查仓库访问"
+  ],
+  [
+   "Account settings",
+   "账户设置"
+  ],
+  [
+   "Retry session",
+   "重试会话"
+  ],
+  [
+   "Worktree location needs attention",
+   "工作树位置需要处理"
+  ],
+  [
+   "Pull request creation unavailable",
+   "无法创建拉取请求"
+  ],
+  [
+   "Conversation not loaded",
+   "对话未加载"
+  ],
+  [
+   "Work directly in this folder for this session",
+   "本次会话直接在此文件夹中工作"
+  ],
+  [
+   "Browser extension",
+   "浏览器扩展"
+  ],
+  [
+   "Allow “",
+   "允许“"
+  ],
+  [
+   "Couldn’t check Computer Use permissions",
+   "无法检查 Computer Use 权限"
+  ],
+  [
+   "Reset, always allowed apps",
+   "重置始终允许的应用"
+  ],
+  [
+   "Insert text box",
+   "插入文本框"
+  ],
+  [
+   "Insert rectangle",
+   "插入矩形"
+  ],
+  [
+   "Insert ellipse",
+   "插入椭圆"
+  ],
+  [
+   "Long dash",
+   "长虚线"
+  ],
+  [
+   "Align text top",
+   "文本顶端对齐"
+  ],
+  [
+   "Align text middle",
+   "文本垂直居中"
+  ],
+  [
+   "Align text bottom",
+   "文本底端对齐"
+  ],
+  [
+   "Bring to front",
+   "置于顶层"
+  ],
+  [
+   "Bring forward",
+   "上移一层"
+  ],
+  [
+   "Send backward",
+   "下移一层"
+  ],
+  [
+   "Send to back",
+   "置于底层"
+  ],
+  [
+   "Align shapes left",
+   "形状左对齐"
+  ],
+  [
+   "Align shapes center",
+   "形状水平居中"
+  ],
+  [
+   "Align shapes right",
+   "形状右对齐"
+  ],
+  [
+   "Align shapes top",
+   "形状顶端对齐"
+  ],
+  [
+   "Align shapes middle",
+   "形状垂直居中"
+  ],
+  [
+   "Align shapes bottom",
+   "形状底端对齐"
+  ],
+  [
+   "Decrease list level",
+   "降低列表级别"
+  ],
+  [
+   "Increase list level",
+   "提升列表级别"
+  ],
+  [
+   "Shape outline color",
+   "形状轮廓颜色"
+  ],
+  [
+   "Outline width",
+   "轮廓宽度"
+  ],
+  [
+   "Outline dash style",
+   "轮廓虚线样式"
+  ],
+  [
+   "Shape styles",
+   "形状样式"
+  ],
+  [
+   "Distribute horizontally",
+   "水平分布"
+  ],
+  [
+   "Distribute vertically",
+   "垂直分布"
+  ],
+  [
+   "Slide editing",
+   "幻灯片编辑"
+  ],
+  [
+   "Rendering presentation",
+   "正在渲染演示文稿"
+  ],
+  [
+   "Slide preview",
+   "幻灯片预览"
+  ],
+  [
+   "Slide editor",
+   "幻灯片编辑器"
+  ],
+  [
+   "Shape line color",
+   "形状线条颜色"
+  ],
+  [
+   "Speaker notes",
+   "演讲者备注"
+  ],
+  [
+   "Saving edit",
+   "正在保存编辑"
+  ],
+  [
+   "Fix, Agency Curated Marketplace",
+   "修复，Agency 精选市场"
+  ],
+  [
+   "Agency Curated Marketplace",
+   "Agency 精选市场"
+  ],
+  [
+   "Fix, Agency Playground Marketplace",
+   "修复，Agency Playground 市场"
+  ],
+  [
+   "Agency Playground Marketplace",
+   "Agency Playground 市场"
+  ],
+  [
+   "Checking Playground marketplace",
+   "正在检查 Playground 市场"
+  ],
+  [
+   "Playground marketplace list unavailable",
+   "Playground 市场列表不可用"
+  ],
+  [
+   "Agency Extensions and Canvases",
+   "Agency 扩展与画布"
+  ],
+  [
+   "Marketplace unavailable",
+   "市场不可用"
+  ],
+  [
+   "Fix, Agency Extensions and Canvases",
+   "修复，Agency 扩展与画布"
+  ],
+  [
+   "Not signed in",
+   "未登录"
+  ],
+  [
+   "Fix, EMU account",
+   "修复，EMU 账户"
+  ],
+  [
+   "Agency install in progress",
+   "Agency 正在安装"
+  ],
+  [
+   "Resolving repository",
+   "正在解析仓库"
+  ],
+  [
+   "Azure DevOps fast poll enabled",
+   "已启用 Azure DevOps 快速轮询"
+  ],
+  [
+   "Could not enable Azure DevOps fast poll",
+   "无法启用 Azure DevOps 快速轮询"
+  ],
+  [
+   "Pick an account",
+   "选择账户"
+  ],
+  [
+   "Terminal freeze traces copied",
+   "终端冻结跟踪已复制"
+  ],
+  [
+   "PR description scroll logs copied",
+   "PR 描述滚动日志已复制"
+  ],
+  [
+   "Repository path",
+   "仓库路径"
+  ],
+  [
+   "Session not archived",
+   "会话未归档"
+  ],
+  [
+   "Also archive nested sessions",
+   "同时归档嵌套会话"
+  ],
+  [
+   "Access revoked",
+   "访问权限已撤销"
+  ],
+  [
+   "Hidden flags that follow these experiments",
+   "跟随这些实验的隐藏标志"
+  ],
+  [
+   "Reset to defaults",
+   "重置为默认"
+  ],
+  [
+   "Experiments reset to defaults",
+   "实验已重置为默认"
+  ],
+  [
+   "Experiment choices restored",
+   "实验选择已恢复"
+  ],
+  [
+   "Hide Git-ignored files",
+   "隐藏 Git 忽略的文件"
+  ],
+  [
+   "Partial GPU",
+   "部分 GPU"
+  ],
+  [
+   "Reasoning effort unavailable",
+   "推理强度不可用"
+  ],
+  [
+   "Pick a model",
+   "选择模型"
+  ],
+  [
+   "Pick an effort level",
+   "选择强度级别"
+  ],
+  [
+   "Unread activity",
+   "未读活动"
+  ],
+  [
+   "Repository settings",
+   "仓库设置"
+  ],
+  [
+   "Performance profile saved with errors",
+   "性能配置已保存（有错误）"
+  ],
+  [
+   "Performance profile cancelled",
+   "性能配置已取消"
+  ],
+  [
+   "Pick a theme mode",
+   "选择主题模式"
+  ],
+  [
+   "Comment options",
+   "评论选项"
+  ],
+  [
+   "Hide reply",
+   "隐藏回复"
+  ],
+  [
+   "Hide replies",
+   "隐藏回复"
+  ],
+  [
+   "Send to session",
+   "发送到会话"
+  ],
+  [
+   "Post comment and send to session",
+   "发表评论并发送到会话"
+  ],
+  [
+   "Comment reply in progress",
+   "评论回复进行中"
+  ],
+  [
+   "Original text could not be located",
+   "找不到原文"
+  ],
+  [
+   "Comments above the viewport",
+   "视口上方的评论"
+  ],
+  [
+   "Comments below the viewport",
+   "视口下方的评论"
+  ],
+  [
+   "Document comments",
+   "文档评论"
+  ],
+  [
+   "Could not search Markdown",
+   "无法搜索 Markdown"
+  ],
+  [
+   "Task wasn't moved",
+   "任务未移动"
+  ],
+  [
+   "API documentation",
+   "API 文档"
+  ],
+  [
+   "Automation metadata",
+   "自动化元数据"
+  ],
+  [
+   "Automation status",
+   "自动化状态"
+  ],
+  [
+   "When started manually",
+   "手动启动时"
+  ],
+  [
+   "No tools",
+   "无工具"
+  ],
+  [
+   "Tool list",
+   "工具列表"
+  ],
+  [
+   "No description",
+   "无描述"
+  ],
+  [
+   "Not online",
+   "未在线"
+  ],
+  [
+   "Status unknown",
+   "状态未知"
+  ],
+  [
+   "Question, scroll to it",
+   "问题，滚动到此处"
+  ],
+  [
+   "Move up, Actions",
+   "上移，操作"
+  ],
+  [
+   "Move down, Actions",
+   "下移，操作"
+  ],
+  [
+   "Make primary project",
+   "设为主项目"
+  ],
+  [
+   "Continue in Project",
+   "在项目中继续"
+  ],
+  [
+   "Change icon",
+   "更改图标"
+  ],
+  [
+   "Reorder tabs",
+   "重新排序标签页"
+  ],
+  [
+   "Change tab icon",
+   "更改标签页图标"
+  ],
+  [
+   "Repository tab icon",
+   "仓库标签页图标"
+  ],
+  [
+   "Repository tab name",
+   "仓库标签页名称"
+  ],
+  [
+   "Closed issues",
+   "已关闭的议题"
+  ],
+  [
+   "Merged pull requests",
+   "已合并的拉取请求"
+  ],
+  [
+   "Enabled automations",
+   "已启用的自动化"
+  ],
+  [
+   "Paused automations",
+   "已暂停的自动化"
+  ],
+  [
+   "Queued pull requests",
+   "排队中的拉取请求"
+  ],
+  [
+   "Recently merged",
+   "最近合并"
+  ],
+  [
+   "All runs",
+   "所有运行"
+  ],
+  [
+   "All deployments",
+   "所有部署"
+  ],
+  [
+   "Production deployments",
+   "生产部署"
+  ],
+  [
+   "Recent changes",
+   "最近更改"
+  ],
+  [
+   "Visual changes",
+   "视觉更改"
+  ],
+  [
+   "Critical alerts",
+   "严重警报"
+  ],
+  [
+   "Fixed alerts",
+   "已修复的警报"
+  ],
+  [
+   "Custom list",
+   "自定义列表"
+  ],
+  [
+   "Custom chart",
+   "自定义图表"
+  ],
+  [
+   "Could not unstar repository",
+   "无法取消收藏仓库"
+  ],
+  [
+   "Could not star repository",
+   "无法收藏仓库"
+  ],
+  [
+   "Could not update repository notifications",
+   "无法更新仓库通知"
+  ],
+  [
+   "All activity",
+   "所有活动"
+  ],
+  [
+   "Repository actions",
+   "仓库操作"
+  ],
+  [
+   "Visibility unavailable",
+   "可见性不可用"
+  ],
+  [
+   "App canvas",
+   "应用画布"
+  ],
+  [
+   "Reload canvas",
+   "重新加载画布"
+  ],
+  [
+   "Refresh canvas state",
+   "刷新画布状态"
+  ],
+  [
+   "Refresh branches",
+   "刷新分支"
+  ],
+  [
+   "Search branches",
+   "搜索分支"
+  ],
+  [
+   "Clear branch search",
+   "清除分支搜索"
+  ],
+  [
+   "Attach gist to prompt",
+   "将 Gist 附加到提示"
+  ],
+  [
+   "Copy gist link",
+   "复制 Gist 链接"
+  ],
+  [
+   "Already attached",
+   "已附加"
+  ],
+  [
+   "Gist deleted",
+   "Gist 已删除"
+  ],
+  [
+   "Hide gists",
+   "隐藏 Gist"
+  ],
+  [
+   "Show gists",
+   "显示 Gist"
+  ],
+  [
+   "No gists yet",
+   "尚无 Gist"
+  ],
+  [
+   "Folder deleted",
+   "文件夹已删除"
+  ],
+  [
+   "Filter gists and files",
+   "筛选 Gist 和文件"
+  ],
+  [
+   "Gist changed on GitHub",
+   "Gist 在 GitHub 上已更改"
+  ],
+  [
+   "File and gist actions",
+   "文件和 Gist 操作"
+  ],
+  [
+   "Autosave paused",
+   "自动保存已暂停"
+  ],
+  [
+   "Gist description",
+   "Gist 描述"
+  ],
+  [
+   "Filename including extension",
+   "文件名（含扩展名）"
+  ],
+  [
+   "Gist not found",
+   "找不到 Gist"
+  ],
+  [
+   "Gist unavailable",
+   "Gist 不可用"
+  ],
+  [
+   "No color",
+   "无颜色"
+  ],
+  [
+   "Bright green",
+   "亮绿色"
+  ],
+  [
+   "Dark blue",
+   "深蓝色"
+  ],
+  [
+   "Dark red",
+   "深红色"
+  ],
+  [
+   "Dark yellow",
+   "深黄色"
+  ],
+  [
+   "Gray 50%",
+   "灰色 50%"
+  ],
+  [
+   "Gray 25%",
+   "灰色 25%"
+  ],
+  [
+   "Paragraph style",
+   "段落样式"
+  ],
+  [
+   "No style",
+   "无样式"
+  ],
+  [
+   "Highlight color",
+   "突出显示颜色"
+  ],
+  [
+   "Character formatting",
+   "字符格式"
+  ],
+  [
+   "Paragraph alignment",
+   "段落对齐"
+  ],
+  [
+   "Lists and indentation",
+   "列表和缩进"
+  ],
+  [
+   "Document editor",
+   "文档编辑器"
+  ],
+  [
+   "Document preview text",
+   "文档预览文本"
+  ],
+  [
+   "Memory enabled",
+   "记忆已启用"
+  ],
+  [
+   "Unknown change",
+   "未知更改"
+  ],
+  [
+   "Memory ID",
+   "记忆 ID"
+  ],
+  [
+   "Previous text unavailable",
+   "先前文本不可用"
+  ],
+  [
+   "Updated text unavailable",
+   "更新后的文本不可用"
+  ],
+  [
+   "Untitled memory",
+   "未命名记忆"
+  ],
+  [
+   "Copy previous memory ID",
+   "复制先前的记忆 ID"
+  ],
+  [
+   "Copy memory ID",
+   "复制记忆 ID"
+  ],
+  [
+   "Memory changes",
+   "记忆更改"
+  ],
+  [
+   "Filter memory changes",
+   "筛选记忆更改"
+  ],
+  [
+   "Load more changes",
+   "加载更多更改"
+  ],
+  [
+   "Changes proposed",
+   "已提出更改"
+  ],
+  [
+   "No changes made",
+   "未做更改"
+  ],
+  [
+   "Run complete",
+   "运行完成"
+  ],
+  [
+   "Dreaming run timeline",
+   "Dreaming 运行时间线"
+  ],
+  [
+   "Manage memories",
+   "管理记忆"
+  ],
+  [
+   "Back to Dreaming",
+   "返回 Dreaming"
+  ],
+  [
+   "Back to Automations",
+   "返回自动化"
+  ],
+  [
+   "Dreaming run unavailable",
+   "Dreaming 运行不可用"
+  ],
+  [
+   "Diagnostics saved",
+   "诊断已保存"
+  ],
+  [
+   "Session not deleted",
+   "会话未删除"
+  ],
+  [
+   "Contact admin",
+   "联系管理员"
+  ],
+  [
+   "Tool call",
+   "工具调用"
+  ],
+  [
+   "Incomplete response",
+   "响应不完整"
+  ],
+  [
+   "Some history hasn't loaded",
+   "部分历史尚未加载"
+  ],
+  [
+   "Approval needed",
+   "需要批准"
+  ],
+  [
+   "Waiting on a dependency",
+   "正在等待依赖项"
+  ],
+  [
+   "An automation",
+   "一个自动化"
+  ],
+  [
+   "An API token",
+   "一个 API 令牌"
+  ],
+  [
+   "Existing grants",
+   "现有授权"
+  ],
+  [
+   "Merge queue",
+   "合并队列"
+  ],
+  [
+   "Code scanning",
+   "代码扫描"
+  ],
+  [
+   "Trending repositories",
+   "热门仓库"
+  ],
+  [
+   "Trending developers",
+   "热门开发者"
+  ],
+  [
+   "External sources",
+   "外部来源"
+  ],
+  [
+   "Reconnect in Customize",
+   "在自定义中重新连接"
+  ],
+  [
+   "Build a custom widget",
+   "构建自定义小部件"
+  ],
+  [
+   "Status: Archived",
+   "状态：已归档"
+  ],
+  [
+   "Group: ",
+   "分组："
+  ],
+  [
+   "Show all",
+   "显示全部"
+  ],
+  [
+   "Terminal bell",
+   "终端响铃"
+  ],
+  [
+   "This project",
+   "此项目"
+  ],
+  [
+   "Change autonomy for this project",
+   "更改此项目的自主级别"
+  ],
+  [
+   "Installed at start",
+   "启动时安装"
+  ],
+  [
+   "No other repositories found",
+   "未找到其他仓库"
+  ],
+  [
+   "Project repositories",
+   "项目仓库"
+  ],
+  [
+   "Worker concurrency",
+   "Worker 并发数"
+  ],
+  [
+   "Web page",
+   "网页"
+  ],
+  [
+   "Cloud Project",
+   "云项目"
+  ],
+  [
+   "Repository files",
+   "仓库文件"
+  ],
+  [
+   "Library file",
+   "库文件"
+  ],
+  [
+   "Skill and MCP suggestions",
+   "技能和 MCP 建议"
+  ],
+  [
+   "GitHub logo, play wave animation",
+   "GitHub 标志，播放波浪动画"
+  ],
+  [
+   "Customize canvas",
+   "自定义画布"
+  ],
+  [
+   "Canvas name",
+   "画布名称"
+  ],
+  [
+   "Canvas color",
+   "画布颜色"
+  ],
+  [
+   "Canvas icon",
+   "画布图标"
+  ],
+  [
+   "Install canvas",
+   "安装画布"
+  ],
+  [
+   "New canvas",
+   "新建画布"
+  ],
+  [
+   "MCP App",
+   "MCP 应用"
+  ],
+  [
+   "Search MCP Apps",
+   "搜索 MCP 应用"
+  ],
+  [
+   "No MCP Apps yet",
+   "尚无 MCP 应用"
+  ],
+  [
+   "Manage MCP servers",
+   "管理 MCP 服务器"
+  ],
+  [
+   "No MCP Apps available",
+   "没有可用的 MCP 应用"
+  ],
+  [
+   "Not available in remote sessions",
+   "远程会话中不可用"
+  ],
+  [
+   "This session isn't available right now",
+   "此会话目前不可用"
+  ],
+  [
+   "Needs a newer Copilot CLI",
+   "需要更新的 Copilot CLI"
+  ],
+  [
+   "Still starting",
+   "仍在启动"
+  ],
+  [
+   "Cloud sessions do not expose local files",
+   "云会话不提供本地文件访问"
+  ],
+  [
+   "Clone on",
+   "克隆到"
+  ],
+  [
+   "Unlock private preview",
+   "解锁私人预览"
+  ],
+  [
+   "No repositories, issues, or pull requests found",
+   "未找到仓库、议题或拉取请求"
+  ],
+  [
+   "No matching accounts or organizations",
+   "没有匹配的账户或组织"
+  ],
+  [
+   "Library sources unavailable",
+   "库来源不可用"
+  ],
+  [
+   "Library item",
+   "库项目"
+  ],
+  [
+   "Saved group",
+   "已保存的分组"
+  ],
+  [
+   "Chat without a repository",
+   "无仓库的聊天"
+  ],
+  [
+   "New environment available",
+   "有新环境可用"
+  ],
+  [
+   "Notification details",
+   "通知详情"
+  ],
+  [
+   "Copy details",
+   "复制详情"
+  ],
+  [
+   "GitHub authorization needed",
+   "需要 GitHub 授权"
+  ],
+  [
+   "Find an artifact",
+   "查找工件"
+  ],
+  [
+   "No artifacts match",
+   "没有匹配的工件"
+  ],
+  [
+   "Go to latest",
+   "转到最新"
+  ],
+  [
+   "Session chat",
+   "会话聊天"
+  ],
+  [
+   "Show session chat",
+   "显示会话聊天"
+  ],
+  [
+   "Hide session chat",
+   "隐藏会话聊天"
+  ],
+  [
+   "Overlap the images and drag the divider to compare",
+   "重叠图片并拖动分隔线进行比较"
+  ],
+  [
+   "Side by side",
+   "并排"
+  ],
+  [
+   "Image comparison mode",
+   "图片比较模式"
+  ],
+  [
+   "Annotated image attached to the chat",
+   "已将标注图片附加到聊天"
+  ],
+  [
+   "Hide for this session",
+   "本次会话隐藏"
+  ],
+  [
+   "Active resource subscriptions",
+   "活跃的资源订阅"
+  ],
+  [
+   "Session Channel subscriptions",
+   "会话频道订阅"
+  ],
+  [
+   "Platform cache diagnostics",
+   "平台缓存诊断"
+  ],
+  [
+   "Reset onboarding",
+   "重置新手引导"
+  ],
+  [
+   "Cycle all themes",
+   "循环切换所有主题"
+  ],
+  [
+   "Light and dark, 1s each, then stops",
+   "浅色和深色，各 1 秒，然后停止"
+  ],
+  [
+   "Backend diagnostics",
+   "后端诊断"
+  ],
+  [
+   "CLI Processes",
+   "CLI 进程"
+  ],
+  [
+   "Platform cache",
+   "平台缓存"
+  ],
+  [
+   "AHP cache",
+   "AHP 缓存"
+  ],
+  [
+   "Task done",
+   "任务完成"
+  ],
+  [
+   "GitHub CLI update recommended",
+   "建议更新 GitHub CLI"
+  ],
+  [
+   "GitHub CLI not found",
+   "未找到 GitHub CLI"
+  ],
+  [
+   "Get the latest GitHub CLI",
+   "获取最新 GitHub CLI"
+  ],
+  [
+   "Queued message recovery needs session history",
+   "排队消息恢复需要会话历史"
+  ],
+  [
+   "Edit SSH host",
+   "编辑 SSH 主机"
+  ],
+  [
+   "Install and restart",
+   "安装并重启"
+  ],
+  [
+   "Stay on Prerelease",
+   "保留预发布版"
+  ],
+  [
+   "Restart required",
+   "需要重启"
+  ],
+  [
+   "Themes and graphics",
+   "主题和图形"
+  ],
+  [
+   "No settings found",
+   "未找到设置"
+  ],
+  [
+   "Cloud project",
+   "云项目"
+  ],
+  [
+   "Base: pull request target branch",
+   "基准：拉取请求目标分支"
+  ],
+  [
+   "Base: ",
+   "基准："
+  ],
+  [
+   "Search by title, number, author, or URL",
+   "按标题、编号、作者或 URL 搜索"
+  ],
+  [
+   "Repository source",
+   "仓库来源"
+  ],
+  [
+   "Retry selection",
+   "重试所选"
+  ],
+  [
+   "No cloud projects yet",
+   "尚无云项目"
+  ],
+  [
+   "Hide assistants",
+   "隐藏助手"
+  ],
+  [
+   "Very dissatisfied",
+   "非常不满意"
+  ],
+  [
+   "Very satisfied",
+   "非常满意"
+  ],
+  [
+   "GitHub Privacy Statement",
+   "GitHub 隐私声明"
+  ],
+  [
+   "Turn finished, unread response",
+   "回合已完成，有未读回复"
+  ],
+  [
+   "Edit sidebar",
+   "编辑侧边栏"
+  ],
+  [
+   "Canvases, sidebar section",
+   "画布，侧边栏区域"
+  ],
+  [
+   "Sidebar items",
+   "侧边栏项目"
+  ],
+  [
+   "Resume project",
+   "恢复项目"
+  ],
+  [
+   "Section name",
+   "区域名称"
+  ],
+  [
+   "Archive all chats",
+   "归档所有聊天"
+  ],
+  [
+   "Clone to this computer",
+   "克隆到这台电脑"
+  ],
+  [
+   "More repositories",
+   "更多仓库"
+  ],
+  [
+   "Retrying, reloading sessions",
+   "正在重试，重新加载会话"
+  ],
+  [
+   "Session summary",
+   "会话摘要"
+  ],
+  [
+   "Pull request: Ready to merge",
+   "拉取请求：可以合并"
+  ],
+  [
+   "Agent merge updates · No action needed",
+   "智能体合并更新 · 无需操作"
+  ],
+  [
+   "Review: Pending",
+   "审查：待处理"
+  ],
+  [
+   "New Project",
+   "新建项目"
+  ],
+  [
+   "Could not dismiss the renderer crash",
+   "无法关闭渲染器崩溃通知"
+  ],
+  [
+   "Could not check renderer recovery",
+   "无法检查渲染器恢复状态"
+  ],
+  [
+   "Untitled project",
+   "未命名项目"
+  ],
+  [
+   "Resize pull request preview",
+   "调整拉取请求预览大小"
+  ],
+  [
+   "Pull request preview unavailable",
+   "拉取请求预览不可用"
+  ],
+  [
+   "Back to pull requests",
+   "返回拉取请求"
+  ],
+  [
+   "Pull requests unavailable",
+   "拉取请求不可用"
+  ],
+  [
+   "Initial overview",
+   "初始概览"
+  ],
+  [
+   "Current sessions",
+   "当前会话"
+  ],
+  [
+   "Finished sessions",
+   "已完成的会话"
+  ],
+  [
+   "Code match",
+   "代码匹配"
+  ],
+  [
+   "Asked for a yes",
+   "请求确认"
+  ],
+  [
+   "Counted down",
+   "已倒计时"
+  ],
+  [
+   "Opened its values",
+   "已打开其值"
+  ],
+  [
+   "Already set",
+   "已设置"
+  ],
+  [
+   "Kept waiting",
+   "持续等待"
+  ],
+  [
+   "Interrupted before matching",
+   "匹配前被中断"
+  ],
+  [
+   "Nothing to act on",
+   "无可执行的操作"
+  ],
+  [
+   "Escape, a real press or stop came first",
+   "Esc、实体按键或停止优先"
+  ],
+  [
+   "Could not copy",
+   "无法复制"
+  ],
+  [
+   "Ended by",
+   "结束方式"
+  ],
+  [
+   "Spoke for",
+   "说话时长"
+  ],
+  [
+   "Partial transcripts",
+   "部分转录"
+  ],
+  [
+   "Controls on the screen",
+   "屏幕上的控件"
+  ],
+  [
+   "Commands listed",
+   "列出的命令"
+  ],
+  [
+   "Waiting on",
+   "正在等待"
+  ],
+  [
+   "What the fast path found",
+   "快速路径的发现"
+  ],
+  [
+   "No reply",
+   "无回复"
+  ],
+  [
+   "Not reported",
+   "未报告"
+  ],
+  [
+   "Request id",
+   "请求 ID"
+  ],
+  [
+   "Choices sent to the model",
+   "发送给模型的选择"
+  ],
+  [
+   "Name as sent",
+   "发送时的名称"
+  ],
+  [
+   "Raw request and reply",
+   "原始请求和回复"
+  ],
+  [
+   "Command result",
+   "命令结果"
+  ],
+  [
+   "Move voice inspector",
+   "移动语音检查器"
+  ],
+  [
+   "Copy all summaries",
+   "复制所有摘要"
+  ],
+  [
+   "Copy all records",
+   "复制所有记录"
+  ],
+  [
+   "Reset voice inspector position",
+   "重置语音检查器位置"
+  ],
+  [
+   "No voice commands yet",
+   "尚无语音命令"
+  ],
+  [
+   "Voice commands, newest first",
+   "语音命令，最新在前"
+  ],
+  [
+   "Copy summary",
+   "复制摘要"
+  ],
+  [
+   "Copy full record",
+   "复制完整记录"
+  ],
+  [
+   "Invalid API key for this provider",
+   "此提供商的 API 密钥无效"
+  ],
+  [
+   "Supports image input",
+   "支持图片输入"
+  ],
+  [
+   "Hide API key",
+   "隐藏 API 密钥"
+  ],
+  [
+   "Show API key",
+   "显示 API 密钥"
+  ],
+  [
+   "API version",
+   "API 版本"
+  ],
+  [
+   "Azure API key",
+   "Azure API 密钥"
+  ],
+  [
+   "Number field",
+   "数字字段"
+  ],
+  [
+   "Context size in tokens",
+   "上下文大小（以 token 计）"
+  ],
+  [
+   "Maximum % system memory to use",
+   "要使用的系统内存最大百分比"
+  ],
+  [
+   "Maximum percent of system memory to use",
+   "要使用的系统内存最大百分比"
+  ],
+  [
+   "Browse Azure ML registry",
+   "浏览 Azure ML 注册表"
+  ],
+  [
+   "Browse Azure ML registry models",
+   "浏览 Azure ML 注册表模型"
+  ],
+  [
+   "Local file",
+   "本地文件"
+  ],
+  [
+   "Not enough memory to start this model",
+   "内存不足，无法启动此模型"
+  ],
+  [
+   "Copy base URL",
+   "复制基础 URL"
+  ],
+  [
+   "Base URL copied",
+   "基础 URL 已复制"
+  ],
+  [
+   "Stop the model before deleting it",
+   "删除前请先停止模型"
+  ],
+  [
+   "Search and filter files",
+   "搜索和筛选文件"
+  ],
+  [
+   "Pull request already exists",
+   "拉取请求已存在"
+  ],
+  [
+   "Built-in, Plugin-contributed",
+   "内置，插件提供"
+  ],
+  [
+   "From GitHub",
+   "来自 GitHub"
+  ],
+  [
+   "Explain improvement",
+   "解释改进"
+  ],
+  [
+   "Triggers and schedule",
+   "触发器和计划"
+  ],
+  [
+   "Improvements to review",
+   "待审查的改进"
+  ],
+  [
+   "Proposed by",
+   "提出者"
+  ],
+  [
+   "Full values",
+   "完整值"
+  ],
+  [
+   "Current configuration",
+   "当前配置"
+  ],
+  [
+   "Dismiss improvement",
+   "忽略改进"
+  ],
+  [
+   "Apply improvement",
+   "应用改进"
+  ],
+  [
+   "No matching languages",
+   "没有匹配的语言"
+  ],
+  [
+   "Other languages",
+   "其他语言"
+  ],
+  [
+   "Recording playback unavailable",
+   "录音播放不可用"
+  ],
+  [
+   "Previous item",
+   "上一项"
+  ],
+  [
+   "Next item",
+   "下一项"
+  ],
+  [
+   "No lines selected",
+   "未选择行"
+  ],
+  [
+   "Refresh assessment",
+   "刷新评估"
+  ],
+  [
+   "High confidence",
+   "高置信度"
+  ],
+  [
+   "Moderate confidence",
+   "中等置信度"
+  ],
+  [
+   "Low confidence",
+   "低置信度"
+  ],
+  [
+   "Supporting evidence",
+   "支持证据"
+  ],
+  [
+   "Evidence concern",
+   "证据疑虑"
+  ],
+  [
+   "Preview video",
+   "预览视频"
+  ],
+  [
+   "Earlier folders",
+   "更早的文件夹"
+  ],
+  [
+   "Use this folder",
+   "使用此文件夹"
+  ],
+  [
+   "Registered non-GitHub repository",
+   "已注册的非 GitHub 仓库"
+  ],
+  [
+   "Repository folder",
+   "仓库文件夹"
+  ],
+  [
+   "WSL version",
+   "WSL 版本"
+  ],
+  [
+   "Distribution state",
+   "发行版状态"
+  ],
+  [
+   "Default distribution",
+   "默认发行版"
+  ],
+  [
+   "Environment ID",
+   "环境 ID"
+  ],
+  [
+   "Provider status",
+   "提供商状态"
+  ],
+  [
+   "Copilot app",
+   "Copilot 应用"
+  ],
+  [
+   "SSH host",
+   "SSH 主机"
+  ],
+  [
+   "No environments yet",
+   "尚无环境"
+  ],
+  [
+   "Repository connected",
+   "仓库已连接"
+  ],
+  [
+   "Folder removed from host",
+   "文件夹已从主机移除"
+  ],
+  [
+   "Repository removed from host",
+   "仓库已从主机移除"
+  ],
+  [
+   "Connection in progress",
+   "连接进行中"
+  ],
+  [
+   "Repositories and folders",
+   "仓库和文件夹"
+  ],
+  [
+   "Repositories on this host",
+   "此主机上的仓库"
+  ],
+  [
+   "No repositories or folders connected",
+   "未连接仓库或文件夹"
+  ],
+  [
+   "No repositories connected",
+   "未连接仓库"
+  ],
+  [
+   "Git repository",
+   "Git 仓库"
+  ],
+  [
+   "SSH connection log",
+   "SSH 连接日志"
+  ],
+  [
+   "Failure details",
+   "失败详情"
+  ],
+  [
+   "Connection log",
+   "连接日志"
+  ],
+  [
+   "Verify SSH host",
+   "验证 SSH 主机"
+  ],
+  [
+   "Trust host",
+   "信任主机"
+  ],
+  [
+   "SSH key",
+   "SSH 密钥"
+  ],
+  [
+   "Reload keys",
+   "重新加载密钥"
+  ],
+  [
+   "Remote username",
+   "远程用户名"
+  ],
+  [
+   "Technical details",
+   "技术详情"
+  ],
+  [
+   "SSH connection ready",
+   "SSH 连接已就绪"
+  ],
+  [
+   "SSH connection ended",
+   "SSH 连接已结束"
+  ],
+  [
+   "Cancel connection",
+   "取消连接"
+  ],
+  [
+   "Initialize and publish to GitHub",
+   "初始化并发布到 GitHub"
+  ],
+  [
+   "WSL 1 not supported",
+   "不支持 WSL 1"
+  ],
+  [
+   "Source branch",
+   "源分支"
+  ],
+  [
+   "Target branch",
+   "目标分支"
+  ],
+  [
+   "Pull request opened",
+   "拉取请求已打开"
+  ],
+  [
+   "Pull request author",
+   "拉取请求作者"
+  ],
+  [
+   "Could not update issue description",
+   "无法更新议题描述"
+  ],
+  [
+   "Empty activity",
+   "暂无活动"
+  ],
+  [
+   "Empty checks",
+   "暂无检查"
+  ],
+  [
+   "Empty commits",
+   "暂无提交"
+  ],
+  [
+   "Pull request relation picker",
+   "拉取请求关联选择器"
+  ],
+  [
+   "Link a pull request",
+   "关联拉取请求"
+  ],
+  [
+   "Unavailable during voice dictation",
+   "语音听写期间不可用"
+  ],
+  [
+   "No version history available",
+   "没有可用的版本历史"
+  ],
+  [
+   "Unknown user",
+   "未知用户"
+  ],
+  [
+   "Artifact actions",
+   "工件操作"
+  ],
+  [
+   "Edit history",
+   "编辑历史"
+  ],
+  [
+   "Artifact saved",
+   "工件已保存"
+  ],
+  [
+   "No blocking issues yet",
+   "尚无阻止性议题"
+  ],
+  [
+   "No blocked issues yet",
+   "尚无被阻止的议题"
+  ],
+  [
+   "Retry, could not load statuses",
+   "重试，无法加载状态"
+  ],
+  [
+   "Could not set issue status",
+   "无法设置议题状态"
+  ],
+  [
+   "Awaiting ready for review",
+   "等待准备审查"
+  ],
+  [
+   "Local · Refreshing",
+   "本地 · 刷新中"
+  ],
+  [
+   "Fallback · Refreshing",
+   "回退 · 刷新中"
+  ],
+  [
+   "Back to chat",
+   "返回聊天"
+  ],
+  [
+   "No filters applied",
+   "未应用筛选"
+  ],
+  [
+   "Current item",
+   "当前项目"
+  ],
+  [
+   "Show hidden breadcrumb items",
+   "显示隐藏的面包屑项目"
+  ],
+  [
+   "Approve and run",
+   "批准并运行"
+  ],
+  [
+   "Workflow needs approval",
+   "工作流需要批准"
+  ],
+  [
+   "Workflows need approval",
+   "工作流需要批准"
+  ],
+  [
+   "Check queued",
+   "检查已排队"
+  ],
+  [
+   "Neutral result",
+   "中性结果"
+  ],
+  [
+   "Check passed",
+   "检查已通过"
+  ],
+  [
+   "Check timed out",
+   "检查已超时"
+  ],
+  [
+   "No checks",
+   "无检查"
+  ],
+  [
+   "Checks passed, skipped, or neutral",
+   "检查已通过、跳过或中性"
+  ],
+  [
+   "Approve workflows and run checks",
+   "批准工作流并运行检查"
+  ],
+  [
+   "Learn about maintainer approval",
+   "了解维护者批准"
+  ],
+  [
+   "Review comment not added",
+   "审查评论未添加"
+  ],
+  [
+   "File tree",
+   "文件树"
+  ],
+  [
+   "No matching commits",
+   "没有匹配的提交"
+  ],
+  [
+   "Image still uploading",
+   "图片仍在上传"
+  ],
+  [
+   "Agent merge options",
+   "智能体合并选项"
+  ],
+  [
+   "Plain language",
+   "通俗语言"
+  ],
+  [
+   "Tour tone",
+   "导览语气"
+  ],
+  [
+   "Outdated · Base changed",
+   "已过期 · 基准已更改"
+  ],
+  [
+   "Outdated · History diverged",
+   "已过期 · 历史已分叉"
+  ],
+  [
+   "Outdated tour",
+   "已过期的导览"
+  ],
+  [
+   "Tour unavailable",
+   "导览不可用"
+  ],
+  [
+   "How the changes fit together",
+   "这些更改如何组合在一起"
+  ],
+  [
+   "Code tour map",
+   "代码导览地图"
+  ],
+  [
+   "Tour overview",
+   "导览概览"
+  ],
+  [
+   "Tour chapters",
+   "导览章节"
+  ],
+  [
+   "Testing and verification",
+   "测试和验证"
+  ],
+  [
+   "Worth knowing",
+   "值得了解"
+  ],
+  [
+   "Required approvals",
+   "所需批准"
+  ],
+  [
+   "Could not update reviewers",
+   "无法更新审查者"
+  ],
+  [
+   "Branch-linked pull requests",
+   "与分支关联的拉取请求"
+  ],
+  [
+   "Update with merge commit",
+   "使用合并提交更新"
+  ],
+  [
+   "Update with rebase",
+   "使用变基更新"
+  ],
+  [
+   "Details sidebar",
+   "详情侧边栏"
+  ],
+  [
+   "Toggle details sidebar",
+   "切换详情侧边栏"
+  ],
+  [
+   "No commits found",
+   "未找到提交"
+  ],
+  [
+   "Already first",
+   "已是第一个"
+  ],
+  [
+   "Already last",
+   "已是最后一个"
+  ],
+  [
+   "Refresh GitHub authorization",
+   "刷新 GitHub 授权"
+  ],
+  [
+   "Unavailable on this device",
+   "此设备上不可用"
+  ],
+  [
+   "Sign-in required",
+   "需要登录"
+  ],
+  [
+   "GitHub authorization required",
+   "需要 GitHub 授权"
+  ],
+  [
+   "Repair required",
+   "需要修复"
+  ],
+  [
+   "Connection needs attention",
+   "连接需要处理"
+  ],
+  [
+   "Setup incomplete",
+   "设置未完成"
+  ],
+  [
+   "Sign in again",
+   "重新登录"
+  ],
+  [
+   "Authorization update unavailable",
+   "授权更新不可用"
+  ],
+  [
+   "Could not check authorization",
+   "无法检查授权"
+  ],
+  [
+   "Could not update authorization",
+   "无法更新授权"
+  ],
+  [
+   "Repository dashboards",
+   "仓库仪表盘"
+  ],
+  [
+   "Preparing session",
+   "正在准备会话"
+  ],
+  [
+   "No session for this run",
+   "此运行没有会话"
+  ],
+  [
+   "Workspace used by a newer run",
+   "工作区被更新的运行占用"
+  ],
+  [
+   "Session files missing",
+   "会话文件缺失"
+  ],
+  [
+   "No changed files",
+   "没有更改的文件"
+  ],
+  [
+   "Commit details and diff",
+   "提交详情和差异"
+  ],
+  [
+   "GitHub Actions billing help",
+   "GitHub Actions 计费帮助"
+  ],
+  [
+   "This automation needs attention",
+   "此自动化需要处理"
+  ],
+  [
+   "Waiting for run events",
+   "正在等待运行事件"
+  ],
+  [
+   "This cloud automation hasn't run yet",
+   "此云自动化尚未运行"
+  ],
+  [
+   "Online",
+   "在线"
+  ],
+  [
+   "Milestone",
+   "里程碑"
+  ],
+  [
+   "Web",
+   "网络"
+  ],
+  [
+   "You",
+   "你"
+  ],
+  [
+   "Tour",
+   "导览"
+  ],
+  [
+   "Bot",
+   "机器人"
+  ],
+  [
+   "Reviewers",
+   "审查者"
+  ],
+  [
+   "Folder",
+   "文件夹"
+  ],
+  [
+   "Outdated",
+   "已过期"
+  ],
+  [
+   "Tools",
+   "工具"
+  ],
+  [
+   "Reconnect",
+   "重新连接"
+  ],
+  [
+   "Exposed",
+   "已公开"
+  ],
+  [
+   "Rate",
+   "速率"
+  ],
+  [
+   "Fix",
+   "修复"
+  ],
+  [
+   "Section",
+   "区域"
+  ],
+  [
+   "Tool",
+   "工具"
+  ],
+  [
+   "Copied",
+   "已复制"
+  ],
+  [
+   "Assignee",
+   "负责人"
+  ],
+  [
+   "Reason",
+   "原因"
+  ],
+  [
+   "Messages",
+   "消息"
+  ],
+  [
+   "Reply",
+   "回复"
+  ],
+  [
+   "Pulse",
+   "动态"
+  ],
+  [
+   "Restart",
+   "重启"
+  ],
+  [
+   "Secret",
+   "私密"
+  ],
+  [
+   "Saved",
+   "已保存"
+  ],
+  [
+   "Deny",
+   "拒绝"
+  ],
+  [
+   "Attachment",
+   "附件"
+  ],
+  [
+   "Free",
+   "可用"
+  ],
+  [
+   "Any",
+   "任意"
+  ],
+  [
+   "Reviewed",
+   "已审查"
+  ],
+  [
+   "Mentions",
+   "提及"
+  ],
+  [
+   "Responsiveness",
+   "响应性"
+  ],
+  [
+   "Support",
+   "支持"
+  ],
+  [
+   "Autonomy",
+   "自主级别"
+  ],
+  [
+   "Bold",
+   "加粗"
+  ],
+  [
+   "Italic",
+   "斜体"
+  ],
+  [
+   "Underline",
+   "下划线"
+  ],
+  [
+   "Strikethrough",
+   "删除线"
+  ],
+  [
+   "Justify",
+   "两端对齐"
+  ],
+  [
+   "Yesterday",
+   "昨天"
+  ],
+  [
+   "Older",
+   "更早"
+  ],
+  [
+   "Investigating",
+   "正在调查"
+  ],
+  [
+   "Resolved",
+   "已解决"
   ]
  ],
  "patterns": [
