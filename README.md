@@ -111,14 +111,6 @@ zsh ~/copilot-zh-mac/plugin/uninstall_plugin.sh
 | `plugin/uninstall_plugin.sh` | 卸载并还原原版 / uninstaller |
 | `plugin/helper.applescript` | 辅助程序源码（持有「应用程序管理」授权）/ helper app source |
 
-## 词典来源 / Dictionary Credits
-
-词典合并自两个 Windows 版汉化项目的公开词典，在此致谢：
-*The dictionary is merged from the public dictionaries of two Windows localization projects — thanks to:*
-
-- [JR-LINK/GithubCopilotZhTool](https://github.com/JR-LINK/GithubCopilotZhTool)（优先采用 / preferred source）
-- [a19353433291/copilot-zh](https://github.com/a19353433291/copilot-zh)
-
 ## 免责声明 / Disclaimer
 
 非官方项目，与 GitHub 无关。本插件会修改 Copilot 应用二进制并重新签名（ad-hoc），可能影响应用的自动更新行为与官方支持范围；使用前请确认你理解并接受这一点，风险自担。官方更新后若汉化失效或应用异常，先运行卸载脚本还原原版再排查。
