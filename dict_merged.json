@@ -38195,6 +38195,930 @@
   [
    "Resolved",
    "已解决"
+  ],
+  [
+   "**Changes requested**",
+   "**已请求更改**"
+  ],
+  [
+   "A remote session is required to restore its history.",
+   "恢复历史记录需要远程会话。"
+  ],
+  [
+   "A voice model is already downloading or switching.",
+   "已有语音模型正在下载或切换。"
+  ],
+  [
+   "Agent Replay is only in development builds.",
+   "Agent Replay 仅在开发版本中提供。"
+  ],
+  [
+   "All shortcuts reset to defaults",
+   "所有快捷键已重置为默认值"
+  ],
+  [
+   "Allow access from other apps",
+   "允许其他应用访问"
+  ],
+  [
+   "Allowing access from other Copilot apps while this app is open.",
+   "在此应用打开时，允许其他 Copilot 应用访问。"
+  ],
+  [
+   "Already continuing this session.",
+   "已在继续此会话。"
+  ],
+  [
+   "An active session is required to change the sandbox.",
+   "更改沙盒需要一个活动会话。"
+  ],
+  [
+   "An active session is required to collect debug logs.",
+   "收集调试日志需要一个活动会话。"
+  ],
+  [
+   "An active session is required to reset tool approvals.",
+   "重置工具批准需要一个活动会话。"
+  ],
+  [
+   "App-managed and file-backed preferences that apply across repositories.",
+   "由应用管理和基于文件的偏好设置，适用于所有仓库。"
+  ],
+  [
+   "Archive the session to keep its work.",
+   "归档会话以保留其工作。"
+  ],
+  [
+   "Archive the sessions to keep their work.",
+   "归档会话以保留其工作。"
+  ],
+  [
+   "Archived sessions can't be pinned.",
+   "已归档的会话无法置顶。"
+  ],
+  [
+   "Archived sessions cannot merge to parent.",
+   "已归档的会话无法合并到父会话。"
+  ],
+  [
+   "Automation link copied",
+   "自动化链接已复制"
+  ],
+  [
+   "Available only in development builds.",
+   "仅在开发版本中可用。"
+  ],
+  [
+   "Bar chart",
+   "柱状图"
+  ],
+  [
+   "Choose a target session in the key settings.",
+   "在按键设置中选择目标会话。"
+  ],
+  [
+   "Choose one of the supported dictation languages.",
+   "选择一种受支持的听写语言。"
+  ],
+  [
+   "Choose whether new sessions use the latest model selected in any session or a preferred model. An organization default can override this setting for Copilot models.",
+   "选择新会话是使用在任何会话中最后选择的模型，还是使用首选模型。组织默认设置可以覆盖 Copilot 模型的此设置。"
+  ],
+  [
+   "Clear is not available for Projects. Use /compact to reduce context instead.",
+   "项目不提供 Clear 功能。请改用 /compact 减少上下文。"
+  ],
+  [
+   "Clear unavailable",
+   "清除不可用项"
+  ],
+  [
+   "Cloud sessions don't open in an app.",
+   "云会话不在应用中打开。"
+  ],
+  [
+   "Connect Google Drive, then try again.",
+   "请先连接 Google Drive，然后重试。"
+  ],
+  [
+   "Connect a Google account to open Google Workspace.",
+   "连接 Google 账号以打开 Google Workspace。"
+  ],
+  [
+   "Connect to these remote sessions before archiving them.",
+   "归档前请先连接到这些远程会话。"
+  ],
+  [
+   "Connect to this remote session before archiving it.",
+   "归档前请先连接到此远程会话。"
+  ],
+  [
+   "Continue in Project isn't enabled.",
+   "未启用“在项目中继续”。"
+  ],
+  [
+   "Copied the checkout path to your clipboard.",
+   "已将签出路径复制到剪贴板。"
+  ],
+  [
+   "Copied the project ID to your clipboard.",
+   "已将项目 ID 复制到剪贴板。"
+  ],
+  [
+   "Copied the pull request URL to your clipboard.",
+   "已将拉取请求 URL 复制到剪贴板。"
+  ],
+  [
+   "Copilot Runtime failed to start",
+   "Copilot Runtime 启动失败"
+  ],
+  [
+   "Copilot Runtime is missing or not reachable, so sessions can't start.",
+   "Copilot Runtime 缺失或无法访问，因此会话无法启动。"
+  ],
+  [
+   "Copilot Runtime is not ready. Open the health check for troubleshooting details.",
+   "Copilot Runtime 尚未就绪。打开健康检查查看故障排除详情。"
+  ],
+  [
+   "Copilot Runtime not found",
+   "未找到 Copilot Runtime"
+  ],
+  [
+   "Copilot could not confirm the effective managed policy for this session. Try again before changing the sandbox.",
+   "Copilot 无法确认此会话的有效托管策略。请重试后再更改沙盒。"
+  ],
+  [
+   "Copilot is disconnected. Stop was not sent.",
+   "Copilot 已断开连接。停止指令未发送。"
+  ],
+  [
+   "Copilot is disconnected. The skill was not sent.",
+   "Copilot 已断开连接。技能未发送。"
+  ],
+  [
+   "Copilot reconnected before the change was confirmed.",
+   "更改确认前 Copilot 已重新连接。"
+  ],
+  [
+   "Copilot reconnected. Check the session status and try again.",
+   "Copilot 已重新连接。请检查会话状态并重试。"
+  ],
+  [
+   "Copilot sessions are unavailable. Open the health check and retry.",
+   "Copilot 会话不可用。打开健康检查并重试。"
+  ],
+  [
+   "Could not enable Azure DevOps fast poll.",
+   "无法启用 Azure DevOps 快速轮询。"
+  ],
+  [
+   "Could not load saved inbox items",
+   "无法加载已保存的收件箱项目"
+  ],
+  [
+   "Could not open repository",
+   "无法打开仓库"
+  ],
+  [
+   "Could not request remote conversation history.",
+   "无法请求远程对话历史记录。"
+  ],
+  [
+   "Couldn't change the sandbox",
+   "无法更改沙盒"
+  ],
+  [
+   "Couldn't change tool permissions.",
+   "无法更改工具权限。"
+  ],
+  [
+   "Couldn't clear the session.",
+   "无法清除会话。"
+  ],
+  [
+   "Couldn't copy keybindings.",
+   "无法复制按键绑定。"
+  ],
+  [
+   "Couldn't copy the API URL.",
+   "无法复制 API URL。"
+  ],
+  [
+   "Couldn't copy the API command.",
+   "无法复制 API 命令。"
+  ],
+  [
+   "Couldn't copy the automation link.",
+   "无法复制自动化链接。"
+  ],
+  [
+   "Couldn't copy the automation link. Try again.",
+   "无法复制自动化链接。请重试。"
+  ],
+  [
+   "Couldn't copy the session debug log.",
+   "无法复制会话调试日志。"
+  ],
+  [
+   "Couldn't copy to the clipboard.",
+   "无法复制到剪贴板。"
+  ],
+  [
+   "Couldn't open Web Inspector",
+   "无法打开 Web Inspector"
+  ],
+  [
+   "Couldn't open session in browser",
+   "无法在浏览器中打开会话"
+  ],
+  [
+   "Couldn't open the session in your browser.",
+   "无法在浏览器中打开会话。"
+  ],
+  [
+   "Couldn't prepare session for the GitHub mobile app",
+   "无法为 GitHub 移动应用准备会话"
+  ],
+  [
+   "Couldn't prepare the session for the GitHub mobile app.",
+   "无法为 GitHub 移动应用准备会话。"
+  ],
+  [
+   "Couldn't reload skills",
+   "无法重新加载技能"
+  ],
+  [
+   "Couldn't reload skills.",
+   "无法重新加载技能。"
+  ],
+  [
+   "Couldn't reset tool approvals.",
+   "无法重置工具批准。"
+  ],
+  [
+   "Couldn't restart the session.",
+   "无法重启会话。"
+  ],
+  [
+   "Couldn't restore experiment choices",
+   "无法恢复实验选项"
+  ],
+  [
+   "Couldn't start the merge.",
+   "无法开始合并。"
+  ],
+  [
+   "Couldn’t continue in Project",
+   "无法在项目中继续"
+  ],
+  [
+   "Couldn’t detach session",
+   "无法分离会话"
+  ],
+  [
+   "Couldn’t send the work to the new Project",
+   "无法将工作发送到新项目"
+  ],
+  [
+   "Critique pass",
+   "评议轮次"
+  ],
+  [
+   "Cross-repository cloud projects can't be changed yet.",
+   "尚不能更改跨仓库云项目。"
+  ],
+  [
+   "Dictation did not start. Check voice setup and microphone permission in Copilot.",
+   "听写未启动。请检查 Copilot 中的语音设置和麦克风权限。"
+  ],
+  [
+   "Dictation is unavailable for this composer.",
+   "此编辑器无法使用听写。"
+  ],
+  [
+   "Dictation was cancelled before it could start.",
+   "听写在开始前被取消。"
+  ],
+  [
+   "Draft pass",
+   "草稿轮次"
+  ],
+  [
+   "Expected a valid GitHub owner and repository name.",
+   "需要有效的 GitHub 所有者和仓库名称。"
+  ],
+  [
+   "Expected a workspace id or a chat id.",
+   "需要工作区 ID 或聊天 ID。"
+  ],
+  [
+   "Failed to copy transcript selection",
+   "无法复制所选记录"
+  ],
+  [
+   "Failed to open folder picker:",
+   "打开文件夹选择器失败："
+  ],
+  [
+   "Finish the pending dialog or decision in Copilot first.",
+   "请先在 Copilot 中完成待处理的对话框或决策。"
+  ],
+  [
+   "Fix pass",
+   "修复轮次"
+  ],
+  [
+   "Follow-up pass",
+   "跟进轮次"
+  ],
+  [
+   "Forking is not supported for sessions running on a remote host.",
+   "不支持为在远程主机上运行的会话创建分支。"
+  ],
+  [
+   "Generate and update agent assessments for this repository. Uses your global preference until you change this toggle, then keeps this repository's choice.",
+   "为此仓库生成和更新智能体评估。在你更改此开关之前使用你的全局偏好，之后保留此仓库的选择。"
+  ],
+  [
+   "GitHub Copilot may be disconnected, your plugins may still be loading, or another change to this plugin is still running. Try again in a moment.",
+   "GitHub Copilot 可能已断开连接、你的插件可能仍在加载，或此插件的另一项更改仍在运行。请稍后重试。"
+  ],
+  [
+   "Group access is unavailable. Check your account and connection.",
+   "群组不可访问。请检查你的账号和连接。"
+  ],
+  [
+   "Handle the pending decision in Copilot first.",
+   "请先在 Copilot 中处理待定决策。"
+  ],
+  [
+   "How many workers repository assistants may start each day. This is a Takeoff account setting. Projects aren't counted: each has its own worker limit in its settings.",
+   "仓库助理每天可以启动多少个工作程序。这是 Takeoff 账号设置。项目不计入：每个项目在其设置中有自己的工作程序上限。"
+  ],
+  [
+   "Image copied",
+   "图片已复制"
+  ],
+  [
+   "Inspect App ExP assignments and temporarily override their boolean input.",
+   "查看 App ExP 分配并临时覆盖其布尔输入。"
+  ],
+  [
+   "Keybindings copied",
+   "按键绑定已复制"
+  ],
+  [
+   "Latest used",
+   "最近使用"
+  ],
+  [
+   "Line chart",
+   "折线图"
+  ],
+  [
+   "Links to shared projects aren't supported yet.",
+   "尚不支持共享项目链接。"
+  ],
+  [
+   "Live updates remain available. Retrying the saved items.",
+   "实时更新仍可用。正在重试已保存的项目。"
+  ],
+  [
+   "Loading complete stored output before exporting this conversation.",
+   "正在加载完整的已存储输出，然后导出此对话。"
+  ],
+  [
+   "Main pass",
+   "主轮次"
+  ],
+  [
+   "Managed policy recheck did not complete.",
+   "托管策略重新检查未完成。"
+  ],
+  [
+   "Merge to parent is only available for git-backed local sessions.",
+   "合并到父会话仅适用于基于 git 的本地会话。"
+  ],
+  [
+   "New dashboard created.",
+   "已创建新仪表板。"
+  ],
+  [
+   "No changed keybindings",
+   "没有更改的按键绑定"
+  ],
+  [
+   "No image file is available.",
+   "没有可用的图片文件。"
+  ],
+  [
+   "No matching performance capture.",
+   "没有匹配的性能捕获。"
+  ],
+  [
+   "No sessions need that pin change.",
+   "没有会话需要该置顶更改。"
+  ],
+  [
+   "No settings imported",
+   "未导入任何设置"
+  ],
+  [
+   "No widgets have been built since the app started.",
+   "应用启动以来尚未构建任何小部件。"
+  ],
+  [
+   "Not connected to the cloud session service.",
+   "未连接到云会话服务。"
+  ],
+  [
+   "Nothing to copy.",
+   "没有可复制的内容。"
+  ],
+  [
+   "Only a session with a worktree has one to recreate.",
+   "只有带工作树的会话才能重新创建工作树。"
+  ],
+  [
+   "Only a session with files opens in an app.",
+   "只有带文件的会话才能在应用中打开。"
+  ],
+  [
+   "Only a top-level project can be primary.",
+   "只有顶级项目才能设为主要项目。"
+  ],
+  [
+   "Only an active child chat can be detached.",
+   "只有活动的子聊天才能分离。"
+  ],
+  [
+   "Only available in development builds with developer tools enabled.",
+   "仅在启用开发者工具的开发版本中可用。"
+  ],
+  [
+   "Only cloud and Codespace sessions have a web destination.",
+   "只有云和 Codespace 会话有网页目标。"
+  ],
+  [
+   "Only its owner can delete a shared project.",
+   "只有所有者才能删除共享项目。"
+  ],
+  [
+   "Open a local session in Copilot first.",
+   "请先在 Copilot 中打开一个本地会话。"
+  ],
+  [
+   "Open this session's composer in Copilot first.",
+   "请先在 Copilot 中打开此会话的编辑器。"
+  ],
+  [
+   "Opening the group on GitHub is not available.",
+   "无法在 GitHub 上打开该群组。"
+  ],
+  [
+   "Opening this automation on GitHub is not available.",
+   "无法在 GitHub 上打开此自动化。"
+  ],
+  [
+   "Panel request expired.",
+   "面板请求已过期。"
+  ],
+  [
+   "Parent session metadata is unavailable.",
+   "父会话元数据不可用。"
+  ],
+  [
+   "Paste a valid GitHub pull request or issue URL.",
+   "粘贴有效的 GitHub 拉取请求或议题 URL。"
+  ],
+  [
+   "Performance profile cancellation failed.",
+   "性能分析取消失败。"
+  ],
+  [
+   "Performance profiling requires developer tools access.",
+   "性能分析需要开发者工具权限。"
+  ],
+  [
+   "Pick a Project to continue in",
+   "选择要继续的项目"
+  ],
+  [
+   "Pick a review verdict",
+   "选择评审结论"
+  ],
+  [
+   "Pick pin or unpin",
+   "选择置顶或取消置顶"
+  ],
+  [
+   "Pick read or unread",
+   "选择已读或未读"
+  ],
+  [
+   "Pick what to copy",
+   "选择要复制的内容"
+  ],
+  [
+   "Pick where to open the session",
+   "选择打开会话的位置"
+  ],
+  [
+   "Project link copied",
+   "项目链接已复制"
+  ],
+  [
+   "Reload is only available in development builds.",
+   "重新加载仅在开发版本中可用。"
+  ],
+  [
+   "Remote sessions not archived",
+   "远程会话未归档"
+  ],
+  [
+   "Required-plugin retry did not complete.",
+   "必需插件重试未完成。"
+  ],
+  [
+   "Restarting project…",
+   "正在重启项目…"
+  ],
+  [
+   "Resuming interrupted work.",
+   "正在恢复中断的工作。"
+  ],
+  [
+   "Review pass",
+   "评审轮次"
+  ],
+  [
+   "Review verdicts",
+   "评审结论"
+  ],
+  [
+   "Revision pass",
+   "修订轮次"
+  ],
+  [
+   "Save a non-blank prompt.",
+   "保存一个非空提示。"
+  ],
+  [
+   "Scheduled prompt",
+   "计划提示"
+  ],
+  [
+   "Send to project",
+   "发送到项目"
+  ],
+  [
+   "Session archive unavailable:",
+   "会话归档不可用："
+  ],
+  [
+   "Session link copied",
+   "会话链接已复制"
+  ],
+  [
+   "Set up voice dictation in Copilot, or stop the other recording first.",
+   "在 Copilot 中设置语音听写，或先停止其他录音。"
+  ],
+  [
+   "Some capture evidence could not be collected. See the saved profile for details.",
+   "部分捕获证据无法收集。详情见已保存的性能分析。"
+  ],
+  [
+   "Some work still needs attention",
+   "部分工作仍需处理"
+  ],
+  [
+   "Start this session in Copilot first.",
+   "请先在 Copilot 中启动此会话。"
+  ],
+  [
+   "Still continuing in Project",
+   "仍在项目中继续"
+  ],
+  [
+   "Stop dictation on its original target first.",
+   "请先在其原始目标上停止听写。"
+  ],
+  [
+   "Stop the other recording first.",
+   "请先停止其他录音。"
+  ],
+  [
+   "Stop was not sent. Check the connection in Copilot.",
+   "停止指令未发送。请检查 Copilot 中的连接。"
+  ],
+  [
+   "Stream Deck authorization could not be verified.",
+   "无法验证 Stream Deck 授权。"
+  ],
+  [
+   "Stream Deck controls require the desktop app.",
+   "Stream Deck 控件需要桌面应用。"
+  ],
+  [
+   "Stream Deck integration is disabled.",
+   "Stream Deck 集成已禁用。"
+  ],
+  [
+   "Target changed. Open the session in Copilot and configure the key again.",
+   "目标已更改。在 Copilot 中打开会话并重新配置按键。"
+  ],
+  [
+   "Target is not loaded. Open it in Copilot first.",
+   "目标尚未加载。请先在 Copilot 中打开它。"
+  ],
+  [
+   "Target is unavailable in this app.",
+   "目标在此应用中不可用。"
+  ],
+  [
+   "Terminal action was cancelled.",
+   "终端操作已取消。"
+  ],
+  [
+   "That conversation is gone.",
+   "该对话已不存在。"
+  ],
+  [
+   "That session has nothing to copy yet.",
+   "此会话暂无可复制的内容。"
+  ],
+  [
+   "That session hasn't started yet.",
+   "此会话尚未开始。"
+  ],
+  [
+   "That session's files aren't on this computer.",
+   "此会话的文件不在这台电脑上。"
+  ],
+  [
+   "That session's worktree isn't missing.",
+   "此会话的工作树并未丢失。"
+  ],
+  [
+   "The Copilot Runtime isn't responding. Open the health check for details.",
+   "Copilot Runtime 未响应。打开健康检查查看详情。"
+  ],
+  [
+   "The GitHub approval page is not available.",
+   "GitHub 审批页面不可用。"
+  ],
+  [
+   "The Project was created. To try again, pick it under Continue in Project.",
+   "项目已创建。要重试，请在“在项目中继续”下选择它。"
+  ],
+  [
+   "The app couldn't open the session.",
+   "应用无法打开会话。"
+  ],
+  [
+   "The app didn’t answer in time and may still finish. Check your Projects before trying again.",
+   "应用未及时响应，但可能仍会完成。重试前请检查你的项目。"
+  ],
+  [
+   "The clipboard has no settings this app supports.",
+   "剪贴板中没有此应用支持的设置。"
+  ],
+  [
+   "The image could not be copied.",
+   "无法复制图片。"
+  ],
+  [
+   "The keybindings are invalid.",
+   "按键绑定无效。"
+  ],
+  [
+   "The parent session is no longer available.",
+   "父会话不再可用。"
+  ],
+  [
+   "The prompt was not sent. Check the connection in Copilot.",
+   "提示未发送。请检查 Copilot 中的连接。"
+  ],
+  [
+   "The runtime did not confirm the sandbox change.",
+   "运行时未确认沙盒更改。"
+  ],
+  [
+   "The sandbox remains on as a fail-safe until Copilot confirms managed policy.",
+   "在 Copilot 确认托管策略之前，沙盒将保持开启作为故障保护。"
+  ],
+  [
+   "The selected file couldn't be launched as an application.",
+   "所选文件无法作为应用启动。"
+  ],
+  [
+   "The settings are invalid.",
+   "设置无效。"
+  ],
+  [
+   "The sign-in is still in progress.",
+   "登录仍在进行中。"
+  ],
+  [
+   "The skill was not invoked. Check the session's skill catalog in Copilot.",
+   "技能未被调用。请检查 Copilot 中会话的技能目录。"
+  ],
+  [
+   "The voice model could not be selected. Check the download error and try again.",
+   "无法选择语音模型。请检查下载错误并重试。"
+  ],
+  [
+   "The worktree is being recreated.",
+   "正在重新创建工作树。"
+  ],
+  [
+   "There is no Cloud creation denial to retry.",
+   "没有可重试的 Cloud 创建拒绝。"
+  ],
+  [
+   "There is no running local turn to stop.",
+   "没有可停止的本地轮次在运行。"
+  ],
+  [
+   "These panel controls require a workspace session.",
+   "这些面板控件需要工作区会话。"
+  ],
+  [
+   "This Codespaces authorization request is no longer needed.",
+   "此 Codespaces 授权请求已不再需要。"
+  ],
+  [
+   "This artifact has no file on this computer.",
+   "此工件在这台电脑上没有文件。"
+  ],
+  [
+   "This artifact isn't an image.",
+   "此工件不是图片。"
+  ],
+  [
+   "This dashboard is not available.",
+   "此仪表板不可用。"
+  ],
+  [
+   "This deletes the project and archives its coordinator session. Sessions it started are left alone. This can't be undone.",
+   "这将删除项目并归档其协调会话。它启动的会话不会受影响。此操作无法撤销。"
+  ],
+  [
+   "This enabled skill is not in the session's loaded catalog.",
+   "此已启用的技能不在会话已加载的目录中。"
+  ],
+  [
+   "This key has no active dictation.",
+   "此按键没有活动的听写。"
+  ],
+  [
+   "This pin change can no longer be undone.",
+   "此置顶更改无法再撤销。"
+  ],
+  [
+   "This project changed since you looked at it, so nothing was deleted. Review it again.",
+   "此项目自你上次查看后已发生变化，因此未删除任何内容。请重新查看。"
+  ],
+  [
+   "This session is not running. Use Send Prompt instead.",
+   "此会话未在运行。请改用发送提示。"
+  ],
+  [
+   "This session is running. Use Steer instead.",
+   "此会话正在运行。请改用 Steer。"
+  ],
+  [
+   "This session must be running before changing the sandbox. Resume it and try again.",
+   "更改沙盒前此会话必须处于运行状态。请恢复它并重试。"
+  ],
+  [
+   "This session runs on a remote environment, where the local sandbox does not apply.",
+   "此会话在远程环境中运行，本地沙盒不适用。"
+  ],
+  [
+   "This voice model is no longer available. Refresh the model list.",
+   "此语音模型不再可用。请刷新模型列表。"
+  ],
+  [
+   "Those sessions are gone.",
+   "这些会话已不存在。"
+  ],
+  [
+   "Try again. Check the repository remote and linked account if the problem continues.",
+   "请重试。如果问题持续，请检查仓库远程和关联账号。"
+  ],
+  [
+   "Try opening the session again.",
+   "请尝试重新打开会话。"
+  ],
+  [
+   "Try opening the session on mobile again.",
+   "请尝试重新在移动端打开会话。"
+  ],
+  [
+   "Unknown Voice dictation error",
+   "未知的语音听写错误"
+  ],
+  [
+   "Unknown canvas color.",
+   "未知的画布颜色。"
+  ],
+  [
+   "Unknown canvas icon.",
+   "未知的画布图标。"
+  ],
+  [
+   "Use at most 8000 characters.",
+   "最多使用 8000 个字符。"
+  ],
+  [
+   "Voice control is not turned on.",
+   "语音控制未开启。"
+  ],
+  [
+   "Voice isn't available in this build.",
+   "此版本不提供语音功能。"
+  ],
+  [
+   "Voice model download failed",
+   "语音模型下载失败"
+  ],
+  [
+   "Wait for the current side question to finish.",
+   "请等待当前附带问题完成。"
+  ],
+  [
+   "Wait for the session execution location to finish loading before changing the sandbox.",
+   "请等待会话执行位置加载完成后再更改沙盒。"
+  ],
+  [
+   "Waiting for the cloud project.",
+   "正在等待云项目。"
+  ],
+  [
+   "We couldn't run the Copilot health check. Sessions won't start until this is resolved.",
+   "无法运行 Copilot 健康检查。在此问题解决之前，会话无法启动。"
+  ],
+  [
+   "Web Inspector could not be opened. Try again.",
+   "无法打开 Web Inspector。请重试。"
+  ],
+  [
+   "Web Inspector requires a native debug build with developer tools enabled.",
+   "Web Inspector 需要启用开发者工具的原生调试版本。"
+  ],
+  [
+   "Widget creation logs are available in the Copilot desktop app.",
+   "小部件创建日志可在 Copilot 桌面应用中查看。"
+  ],
+  [
+   "Widget creation logs copied",
+   "小部件创建日志已复制"
+  ],
+  [
+   "You haven't changed any shortcuts, so the copied list is empty.",
+   "你尚未更改任何快捷键，因此复制的列表为空。"
+  ],
+  [
+   "Your settings were updated.",
+   "你的设置已更新。"
+  ],
+  [
+   "Your shortcuts were updated.",
+   "你的快捷键已更新。"
+  ],
+  [
+   "applied fixes",
+   "已应用修复"
+  ],
+  [
+   "applying fixes",
+   "正在应用修复"
+  ],
+  [
+   "calculating size...",
+   "正在计算大小…"
+  ],
+  [
+   "changes requested",
+   "已请求更改"
+  ],
+  [
+   "request changes",
+   "请求更改"
+  ],
+  [
+   "reviewed the draft",
+   "已评审草稿"
+  ],
+  [
+   "reviewing the draft",
+   "正在评审草稿"
+  ],
+  [
+   "ship it",
+   "可以发布"
   ]
  ],
  "patterns": [
