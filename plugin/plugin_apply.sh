@@ -26,9 +26,14 @@ trap 'rmdir "$STATE/lock"' EXIT
 
 CUR=$(shasum -a 256 "$BIN" | awk '{print $1}')
 APPLIED=$(cat "$STATE/applied.sha" 2>/dev/null || echo none)
+DICT_SHA=$(shasum -a 256 "$BASE/dict_merged.json" | awk '{print $1}')
+APPLIED_DICT=$(cat "$STATE/applied_dict.sha" 2>/dev/null || echo none)
 if [ "$CUR" = "$APPLIED" ]; then
-  log "已是汉化状态，无操作 ($MODE)"
-  exit 0
+  if [ "$DICT_SHA" = "$APPLIED_DICT" ]; then
+    log "已是汉化状态，无操作 ($MODE)"
+    exit 0
+  fi
+  log "词典已更新，基于 pristine 重新应用 ($MODE)"
 fi
 
 if pgrep -f "$BIN" >/dev/null 2>&1; then
@@ -44,7 +49,8 @@ if [ "$MODE" != "--watcher" ]; then
 fi
 
 PRISTINE=$(cat "$STATE/pristine.sha" 2>/dev/null || echo none)
-if [ "$CUR" != "$PRISTINE" ]; then
+# 注意：CUR == APPLIED 是词典更新后的重打，当前主程序是已打补丁的，绝不能存为 pristine
+if [ "$CUR" != "$PRISTINE" ] && [ "$CUR" != "$APPLIED" ]; then
   log "检测到新主程序（官方更新？），更新 pristine 备份"
   cp "$BIN" "$STATE/pristine.bin"
   echo "$CUR" > "$STATE/pristine.sha"
@@ -77,6 +83,7 @@ if ! codesign --force --deep --sign - "$APP" >> "$LOG" 2>&1; then
   exit 1
 fi
 shasum -a 256 "$BIN" | awk '{print $1}' > "$STATE/applied.sha"
+echo "$DICT_SHA" > "$STATE/applied_dict.sha"
 /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP/Contents/Info.plist" 2>/dev/null > "$STATE/version.txt" || true
 rm -rf "$HOME/Library/Caches/com.github.githubapp" "$HOME/Library/WebKit/com.github.githubapp"
 log "汉化应用完成（版本 $(cat "$STATE/version.txt" 2>/dev/null)）"

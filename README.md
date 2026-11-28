@@ -10,8 +10,8 @@
 
 - **原地汉化**：直接修改 `/Applications/GitHub Copilot.app` 本体，不装副本、不多一个 App
   *In-place patching of `/Applications/GitHub Copilot.app` itself — no duplicate app*
-- **覆盖量大**：合并词典 7,388 条精确翻译 + 183 条正则规则，实测替换 4,740 处界面文案
-  *Large coverage: a merged dictionary of 7,388 exact entries + 183 regex rules; 4,740 replacements applied in testing*
+- **覆盖量大**：合并词典 8,816 条精确翻译 + 183 条正则规则，实测替换 6,443 处界面文案
+  *Large coverage: a merged dictionary of 8,816 exact entries + 183 regex rules; 6,443 replacements applied in testing*
 - **自动跟随更新**：官方更新覆盖汉化后，后台 watcher 在几分钟内自动重新应用，并弹出通知
   *Auto re-apply: a background watcher detects official updates and re-applies the localization within minutes, with a notification*
 - **随时可还原**：安装前完整备份官方原版主程序，一条命令卸载并恢复 GitHub 官方签名
@@ -104,8 +104,9 @@ zsh ~/copilot-zh-mac/plugin/uninstall_plugin.sh
 | 路径 / Path | 说明 / Description |
 |---|---|
 | `patch_full.py` | 补丁器（资源表定位、替换、重压缩回写）/ the patcher |
-| `dict_merged.json` | 合并词典：精确 7,388 条 + 正则 183 条 / merged dictionary |
+| `dict_merged.json` | 合并词典：精确 8,816 条 + 正则 183 条 / merged dictionary |
 | `analyze_hits.py` | 排查工具：列出每个 bundle 命中的词条 / debugging tool |
+| `mine_untranslated.py` | 盘点工具：提取未被词典覆盖的英文文案候选 / mining tool for untranslated strings |
 | `plugin/plugin_apply.sh` | 应用引擎：哈希比对 → 备份 → 补丁 → 写回 → 重签名 / apply engine |
 | `plugin/install_plugin.sh` | 一次性安装 / one-time installer |
 | `plugin/uninstall_plugin.sh` | 卸载并还原原版 / uninstaller |
