@@ -10,8 +10,8 @@
 
 - **原地汉化**：直接修改 `/Applications/GitHub Copilot.app` 本体，不装副本、不多一个 App
   *In-place patching of `/Applications/GitHub Copilot.app` itself — no duplicate app*
-- **覆盖量大**：合并词典 9,780 条精确翻译 + 183 条正则规则，实测替换 7,524 处界面文案
-  *Large coverage: a merged dictionary of 9,780 exact entries + 183 regex rules; 7,524 replacements applied in testing*
+- **覆盖量大**：合并词典 9,780 条精确翻译 + 183 条正则规则，实测替换 7,495 处界面文案
+  *Large coverage: a merged dictionary of 9,780 exact entries + 183 regex rules; 7,495 replacements applied in testing*
 - **自动跟随更新**：官方更新覆盖汉化后，后台 watcher 在几分钟内自动重新应用，并弹出通知
   *Auto re-apply: a background watcher detects official updates and re-applies the localization within minutes, with a notification*
 - **随时可还原**：安装前完整备份官方原版主程序，一条命令卸载并恢复 GitHub 官方签名

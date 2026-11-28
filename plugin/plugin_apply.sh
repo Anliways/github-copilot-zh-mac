@@ -61,7 +61,7 @@ cp "$STATE/pristine.bin" "$STATE/work.bin"
 # PATCH_DENY: 个别字面量是程序内部标识符而非界面文案，翻了会让应用在启动/登录
 # 阶段崩溃（2026-11-28 二分实测: "Home" 是键名/目录键，译成「主页」必崩）。
 # 名单只增不减，除非逐个验证过。
-export PATCH_DENY="Home"
+export PATCH_DENY="Home,**Changes requested**,Add account,Automation link copied,Bar chart,Clear unavailable,Couldn't copy keybindings.,Couldn't reload skills,Couldn't reload skills.,Couldn’t detach session,Critique pass,Dark,Default,Draft pass,Fix pass,Follow-up pass,Image copied,Keybindings copied,Latest used,Learn more,Light,Line chart,Main pass,New dashboard created.,No changed keybindings,No settings imported,Nothing to copy.,Panel request expired.,Project link copied,Restarting project…,Resuming interrupted work.,Review pass,Review verdicts,Revision pass,Scheduled prompt,Send to project,Session archive unavailable:,Session link copied,System,Unknown canvas color.,Unknown canvas icon.,Upgrade plan,applied fixes,applying fixes,calculating size...,changes requested,request changes,reviewed the draft,reviewing the draft,ship it"
 if ! python3 -u "$BASE/patch_full.py" "$STATE/work.bin" "$BASE/dict_merged.json" >> "$LOG" 2>&1; then
   log "补丁失败，原版保持不动"
   exit 1
